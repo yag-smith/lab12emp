@@ -1,0 +1,91 @@
+/* Estilos ligeros para mejorar presentación */
+
+/* Centrar la imagen y ajustar títulos en Home */
+section.text-center img {
+	display: block;
+	margin-left: auto;
+	margin-right: auto;
+}
+
+/* Card: asegurar altura y buen recorte */
+.card img {
+	height: 240px;
+	object-fit: cover;
+}
+
+/* Paginación compacta */
+.pagination {
+	gap: 6px;
+}
+.page-link {
+	min-width: 40px;
+	text-align: center;
+}
+.page-item.disabled .page-link {
+	pointer-events: none;
+	opacity: 0.6;
+}
+
+/* Pequeños ajustes responsivos */
+@media (max-width: 576px) {
+	.page-link { min-width: 34px; padding: 6px; }
+}
+
+/* Estilos para el Home decorativo */
+.hero-decor {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+.logo-badge {
+	width: 150px;
+	height: 150px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	border-radius: 50%;
+	/* Fondo tipo esfera con tonos verdes */
+	background: radial-gradient(circle at 28% 28%, #dfffdc 0%, #8ef08a 25%, #2f8a2f 55%, #07210a 100%);
+	color: #eaffea;
+	font-weight: 800;
+	font-size: 30px;
+	letter-spacing: 1px;
+	/* Borde y brillo neon */
+	border: 2px solid #39ff14;
+	box-shadow:
+		0 0 8px rgba(57,255,20,0.9), /* glow fuerte */
+		0 10px 30px rgba(0,0,0,0.6), /* sombra profunda */
+		inset 0 3px 12px rgba(255,255,255,0.06); /* brillo interior */
+	text-shadow: 0 2px 6px rgba(0,0,0,0.6), 0 0 10px rgba(57,255,20,0.45);
+	transform-origin: center;
+	transition: transform .22s ease, box-shadow .22s ease;
+	animation: neon-pulse 2.8s ease-in-out infinite alternate;
+}
+
+/* Pequeña animación sutil */
+.logo-badge { transform-origin: center; transition: transform .28s ease; }
+.logo-badge:hover { transform: translateY(-6px) scale(1.04); }
+
+/* Animación de pulso neon */
+@keyframes neon-pulse {
+	0% {
+		box-shadow: 0 0 6px rgba(57,255,20,0.7), 0 8px 20px rgba(0,0,0,0.5), inset 0 2px 8px rgba(255,255,255,0.04);
+		transform: translateY(0) scale(1);
+	}
+	100% {
+		box-shadow: 0 0 18px rgba(57,255,20,1), 0 18px 40px rgba(0,0,0,0.6), inset 0 3px 14px rgba(255,255,255,0.06);
+		transform: translateY(-4px) scale(1.03);
+	}
+}
+
+/* Contenedor sutil con borde neon tenue */
+.hero-decor {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	padding: 10px;
+	border-radius: 14px;
+	box-shadow: 0 0 18px rgba(57,255,20,0.06);
+	border: 1px solid rgba(57,255,20,0.06);
+}
+
